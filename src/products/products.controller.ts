@@ -24,7 +24,7 @@ export class ProductsController {
 
     @Patch(":id")
     updateProduct(@Param("id") prodId: string, @Body("title") prodTitle: string, @Body("description") prodDesc: string, @Body("price") prodPrice: number): any{
-        this.productsService.updateProduct(prodId, prodTitle, prodDesc, prodPrice);)
+        this.productsService.updateProduct(prodId, prodTitle, prodDesc, prodPrice);
         return null;
     }
 

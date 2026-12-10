@@ -44,6 +44,7 @@ export class ProductsService {
             if(price){
                 updatedProduct.price = price;
             }
+            this.products[ind] = updatedProduct;
         }
     }
 
